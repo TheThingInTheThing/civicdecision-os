@@ -7,6 +7,12 @@ the first stable release; while the project is alpha, minor versions may include
 
 ### Public product and documentation
 
+- Added a deterministic repository-relative documentation link checker
+  (`scripts/check_doc_links.py`) that validates Markdown links across
+  `README.md` and `docs/` against the repository tree, ignoring external URLs
+  and in-page anchors. It runs in the Documentation workflow before the strict
+  MkDocs build, so renamed or removed artifacts are caught before merge.
+
 - Published a public, read-only guided walkthrough at
   `https://civicdecision-os.limingrui2.chatgpt.site` with an evidence-gate overview, completed and
   deliberately infeasible Suffolk reference runs, explicit claim boundaries, and a local

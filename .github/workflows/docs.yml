@@ -32,6 +32,10 @@ jobs:
           cache: pip
       - name: Install documentation dependencies
         run: python -m pip install '.[docs]'
+      - name: Check repository-relative documentation links
+        # Deterministic filesystem-only check that catches renamed/removed
+        # artifacts before merge, independent of the MkDocs build.
+        run: python scripts/check_doc_links.py --repo .
       - name: Build strict documentation site
         run: mkdocs build --strict
       - uses: actions/configure-pages@v5
