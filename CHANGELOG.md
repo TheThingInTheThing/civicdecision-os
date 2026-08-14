@@ -7,6 +7,13 @@ the first stable release; while the project is alpha, minor versions may include
 
 ### Public product and documentation
 
+- Added a one-city provenance walkthrough
+  (`docs/tutorials/TRACE_A_CITY_RECORD.md`): query the committed Los Angeles
+  city record, read the evidence types behind each capability, resolve
+  `evidence_refs` to exact source artifacts in `catalog/product/sources/index.json`,
+  and map `source_ids` to retrieved artifacts. Linked from `docs/index.md` and
+  the MkDocs tutorials nav.
+
 - Added a deterministic repository-relative documentation link checker
   (`scripts/check_doc_links.py`) that validates Markdown links across
   `README.md` and `docs/` against the repository tree, ignoring external URLs

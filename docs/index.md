@@ -15,6 +15,7 @@ preserve an infeasible or insufficient-evidence result instead of forcing a reco
 |---|---|---|
 | Understand the product without installing it | [Public walkthrough](https://civicdecision-os.limingrui2.chatgpt.site) | A read-only evidence-gate and reference-case tour |
 | Generate and verify an artifact | [Build your first DecisionPack](tutorials/FIRST_DECISIONPACK.md) | Completed and deliberately infeasible golden outputs |
+| Trace a record back to its sources | [Trace one city record](tutorials/TRACE_A_CITY_RECORD.md) | One real city projection, its evidence types, and exact source artifacts |
 | Define a city without overstating readiness | [Add and validate a city](tutorials/ADD_A_CITY.md) | A schema-valid adapter with explicit data gaps |
 | Author an intervention question | [Build and review a scenario](tutorials/BUILD_REVIEW_SCENARIO.md) | A schema-valid scenario and review checklist |
 | Integrate the validated snapshot | [REST API](API.md) or [Python SDK](SDK.md) | Read-only typed product resources |

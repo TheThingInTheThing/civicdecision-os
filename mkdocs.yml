@@ -41,6 +41,7 @@ nav:
       - Build your first DecisionPack: tutorials/FIRST_DECISIONPACK.md
       - Add and validate a city: tutorials/ADD_A_CITY.md
       - Build and review a scenario: tutorials/BUILD_REVIEW_SCENARIO.md
+      - Trace one city record: tutorials/TRACE_A_CITY_RECORD.md
   - Concepts:
       - Architecture: ARCHITECTURE.md
       - Product surfaces: PRODUCT_SURFACES.md
